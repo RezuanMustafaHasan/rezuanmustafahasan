@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="325" viewBox="0 0 900 325" role="img" aria-labelledby="title desc">
+  <title id="title">Rezuan Mustafa Hasan</title>
+  <desc id="desc">An orange and cream book cover. A mechanical typewriter types the word Bangla beside Rezuan's name. Computer Science and Engineering at KUET in Khulna, Bangladesh.</desc>
+  <style>
+    .sans {font-family:Arial,Helvetica,sans-serif}
+    .mono {font-family:ui-monospace,Consolas,monospace}
+    @media (prefers-reduced-motion:no-preference) {
+      .carriage {animation:travel 6s ease-in-out 2}
+      .type-line {animation:type 6s steps(6,end) 2;transform-origin:682px 136px}
+      @keyframes travel {0%,10%,100% {transform:translateX(0)} 67%,85% {transform:translateX(-12px)}}
+      @keyframes type {0%,10% {transform:scaleX(.12)} 67%,100% {transform:scaleX(1)}}
+    }
+  </style>
+  <defs>
+    <pattern id="halftone" x="0" y="0" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1.05" fill="#27261f"/>
+    </pattern>
+    <pattern id="keys" width="16" height="14" patternUnits="userSpaceOnUse" patternTransform="matrix(1 0 -.29 1 0 0)">
+      <rect width="12" height="9" x="2" y="2" rx="2" fill="#22221e"/>
+      <path d="M5 6h5" stroke="#f5f5ee" stroke-width="1.3"/>
+    </pattern>
+    <clipPath id="plate"><rect width="900" height="325" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#plate)">
+    <rect width="900" height="325" fill="#f5f5ee"/>
+    <rect x="552" width="348" height="325" fill="#ff6600"/>
+    <circle cx="775" cy="166" r="133" fill="url(#halftone)" opacity=".43"/>
+    <circle cx="775" cy="166" r="119" fill="#ff832f"/>
+    <g fill="#191a16">
+      <path d="M34 36h9v16h-9zM46 31h5v21h-5zM54 40h7v12h-7z" fill="#ff6600"/>
+      <text x="76" y="48" class="mono" font-size="14" font-weight="bold" letter-spacing="1.4">COMPUTER SCIENCE / KUET</text>
+      <text x="29" y="146" font-size="88" font-family="Georgia,'DejaVu Serif',serif" letter-spacing="-5">Rezuan</text>
+      <text x="30" y="218" font-size="72" font-weight="bold" class="sans" letter-spacing="-4">Mustafa Hasan</text>
+      <path d="M34 246H516" stroke="#aeafa1"/>
+      <text x="34" y="273" class="sans" font-size="18">Bangla language models &amp; software engineering</text>
+      <text x="34" y="301" class="mono" font-size="13" letter-spacing="1.3">KHULNA, BANGLADESH</text>
+    </g>
+    <!-- Ribbon, carriage, key bed, and chassis of a portable typewriter. -->
+    <g stroke-linejoin="round" stroke-linecap="round">
+      <ellipse cx="733" cy="270" rx="143" ry="10" fill="#1c1d19" opacity=".22"/>
+      <g class="carriage" stroke="#20211c" stroke-width="4">
+        <path d="M654 172l13-119q1-10 9-12h128q-9 5-10 17l-11 114Z" fill="#f5f5ee"/>
+        <path d="M795 58h22l-2-9q-2-8-11-8-8 0-9 17Z" fill="#ffbd83"/>
+        <path d="M680 61h42" stroke-width="2"/>
+        <!-- Outlined Bengali lettering keeps the script legible across platforms. -->
+        <g transform="translate(682 109) scale(0.042 -0.042)" stroke="none" fill="#21231c"><path transform="translate(0 0)" d="M457 -24 388 19Q352 74 303.5 112.0Q255 150 196.0 173.0Q137 196 67 204L12 351Q69 388 129.5 419.0Q190 450 254 475Q313 498 376 515V550H7L-35 622H538L581 550H466V-22ZM376 127V382Q344 371 311 358Q268 340 227 319Q198 304 172 288Q202 278 232 262Q278 238 319 199Q351 168 376 127Z"/><path transform="translate(546 0)" d="M162 -35 80 1V455Q74 492 58.0 521.0Q42 550 12 550H7L-35 622H1Q27 622 46.0 608.5Q65 595 78 567Q80 562 82 556Q82 560 82 565Q80 601 80 616V710L87 713L155 677L162 622H242L284 550H169V-33Z"/><path transform="translate(795 0)" d="M189 335Q146 335 115.5 354.5Q85 374 69.0 406.5Q53 439 53 476Q53 518 72.0 551.0Q91 584 124.0 603.0Q157 622 200 622Q243 622 274.0 603.0Q305 584 322.0 552.0Q339 520 339 481Q339 438 320.0 405.0Q301 372 267.0 353.5Q233 335 189 335ZM161 407Q185 407 209.5 425.0Q234 443 250.5 469.0Q267 495 267 517Q267 530 258.5 539.0Q250 548 232 548Q209 548 184.5 531.5Q160 515 143.0 490.5Q126 466 126 442Q126 425 136.5 416.0Q147 407 161 407ZM330 -67Q291 -12 257.0 27.0Q223 66 189.5 93.0Q156 120 122.5 140.5Q89 161 51 180L120 300Q172 265 218.5 211.0Q265 157 305.0 90.5Q345 24 378 -49Z"/><path transform="translate(1187 0)" d="M593 -35 511 1V246Q497 293 478 314Q453 341 425 341Q400 341 384.0 318.5Q368 296 369 249L338 258Q320 306 284.5 328.5Q249 351 203 351Q153 351 126.5 326.0Q100 301 100 257Q100 233 107.5 215.0Q115 197 129 187Q131 185 133 184Q132 191 132 199Q132 236 154.5 258.0Q177 280 210 280Q251 280 274.5 254.5Q298 229 298 188Q298 143 270.5 118.0Q243 93 195 93Q142 93 100.0 119.0Q58 145 34.5 192.0Q11 239 11 303Q11 390 56.0 438.0Q101 486 167 486Q211 486 244.0 467.5Q277 449 298 418Q306 406 312 393Q317 423 331 445Q356 481 392 481Q422 481 447.0 460.0Q472 439 493 400Q506 374 519 340Q517 357 515 374Q511 409 511 452V550H7L-35 622H672L716 550H601V-33Z"/><path transform="translate(1868 0)" d="M162 -35 80 1V455Q74 492 58.0 521.0Q42 550 12 550H7L-35 622H1Q27 622 46.0 608.5Q65 595 78 567Q80 562 82 556Q82 560 82 565Q80 601 80 616V710L87 713L169 677V-33Z"/></g>
+        <path d="M682 125h36m6 0h25" stroke-width="3" opacity=".55"/>
+        <path class="type-line" d="M682 135h64" stroke-width="3" opacity=".55"/>
+        <path d="M633 153h181v14H633z" fill="#2c2f29"/>
+        <path d="M642 154h162" stroke="#c3c2a9" stroke-width="2"/>
+        <rect x="621" y="147" width="13" height="25" rx="4" fill="#f5f5ee"/>
+        <rect x="813" y="147" width="13" height="25" rx="4" fill="#f5f5ee"/>
+        <path d="M621 150l-17-12h-10" fill="none"/>
+      </g>
+      <path d="M624 171q4-10 14-10h171q11 0 16 12l15 48-13 44H603l-7-20Z" fill="#20211c" stroke="#20211c" stroke-width="4"/>
+      <path d="M633 174h158l-11 23H622Z" fill="#494b40"/>
+      <path d="M640 176h142" stroke="#949283" stroke-width="2"/>
+      <path d="M651 182q17 21 51 21t61-21" stroke="#ff8a42" stroke-width="3" fill="none"/>
+      <path d="M700 187l6-6 6 6-6 5Z" fill="#f5f5ee"/>
+      <path d="M600 213l23-17q6-4 14-2l21 7h118l20-10h16l13 20-14 45H592Z" stroke="#1c1d19" stroke-width="4" fill="#f5f5ee"/>
+      <path d="M624 208h168l-9 31H612Z" fill="url(#keys)"/>
+      <path d="M650 243h100l-2 5H648Z" fill="#262720"/>
+      <path d="M592 256h219l14-44 14 10-12 43H602Z" fill="#282b25" stroke="#20211c" stroke-width="3"/>
+      <path d="M608 258h188" stroke="#77796b" stroke-width="2"/>
+      <path d="M610 265h18v5h-18zm181 0h22v5h-22z" fill="#20211c"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,82 @@
+Category,Skill,Repository,Source URL
+Programming,Python,RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration,https://github.com/RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration/blob/b6c842cc3295f26655983d714b7adecf13676289/bert/model.py
+Programming,C,RezuanMustafaHasan/CompilerProjectAST,https://github.com/RezuanMustafaHasan/CompilerProjectAST/blob/7c6dea2a324353530050473e4eb3d9218f80da2b/parser_runtime.c
+Programming,C++,RezuanMustafaHasan/ParcelSortingCoveyorOpenGL,https://github.com/RezuanMustafaHasan/ParcelSortingCoveyorOpenGL/blob/999ccb9f0c192ea30a7f043f58fce3899ac530f8/src/FactorySimulation.cpp
+Programming,Java,RezuanMustafaHasan/mini-marketplace,https://github.com/RezuanMustafaHasan/mini-marketplace/blob/0a5c8fb186eddb0174b9ef294385752578301041/src/main/java/com/hasan/marketplace/service/impl/OrderServiceImpl.java
+Programming,Object-oriented programming,RezuanMustafaHasan/mini-marketplace,https://github.com/RezuanMustafaHasan/mini-marketplace/blob/0a5c8fb186eddb0174b9ef294385752578301041/src/main/java/com/hasan/marketplace/service/impl/OrderServiceImpl.java
+Programming,Swift,RezuanMustafaHasan/NewsBit,https://github.com/RezuanMustafaHasan/NewsBit/blob/4531b9b88f021c9da58620ac1fafc19b0aaeeb57/NewsBit/NewsFeedService.swift
+Programming,JavaScript,RezuanMustafaHasan/Wanderlust,https://github.com/RezuanMustafaHasan/Wanderlust/blob/a4982a080f7f52754f0cdacff165f6f3fb3f36a5/controllers/listing.js
+Programming,SQL,RezuanMustafaHasan/Stock-Analyzer,https://github.com/RezuanMustafaHasan/Stock-Analyzer/blob/5016316d0feabe249e47d2aa7a1f6f54fee275b4/backend2/schema.sql
+Programming,HTML,RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration,https://github.com/RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration/blob/b6c842cc3295f26655983d714b7adecf13676289/client/index.html
+Programming,CSS,RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration,https://github.com/RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration/blob/b6c842cc3295f26655983d714b7adecf13676289/client/src/styles.css
+Language models,NumPy,RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration,https://github.com/RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration/blob/b6c842cc3295f26655983d714b7adecf13676289/bert/train.py
+Language models,scikit-learn,RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration,https://github.com/RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration/blob/b6c842cc3295f26655983d714b7adecf13676289/bert/train.py
+Language models,BanglaBERT,RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration,https://github.com/RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration/blob/b6c842cc3295f26655983d714b7adecf13676289/bert/model.py
+Language models,PyTorch,RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration,https://github.com/RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration/blob/b6c842cc3295f26655983d714b7adecf13676289/bert/model.py
+Language models,Hugging Face Transformers,RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration,https://github.com/RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration/blob/b6c842cc3295f26655983d714b7adecf13676289/bert/model.py
+Language models,Subword alignment,RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration,https://github.com/RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration/blob/b6c842cc3295f26655983d714b7adecf13676289/bert/model.py
+Language models,fastText,RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration,https://github.com/RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration/blob/b6c842cc3295f26655983d714b7adecf13676289/bilstm/README.md
+Language models,BiLSTM,RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration,https://github.com/RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration/blob/b6c842cc3295f26655983d714b7adecf13676289/bilstm/README.md
+Language models,Gemini API integration,rezwanahammad/Therapeia,https://github.com/rezwanahammad/Therapeia/blob/def7dadda5d27e44b3f1c1b385e297716070ab59/README.md
+Language models,LangChain,RezuanMustafaHasan/Photon,https://github.com/RezuanMustafaHasan/Photon/blob/08ec2229077872bf1942fa0f257f987ec93dc229/docs/ARCHITECTURE.md
+Language models,Lesson-grounded generation,RezuanMustafaHasan/Photon,https://github.com/RezuanMustafaHasan/Photon/blob/08ec2229077872bf1942fa0f257f987ec93dc229/docs/ARCHITECTURE.md
+Evaluation & algorithms,Macro-F1 evaluation,RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration,https://github.com/RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration/blob/b6c842cc3295f26655983d714b7adecf13676289/README.md
+Evaluation & algorithms,Sequence labeling,RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration,https://github.com/RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration/blob/b6c842cc3295f26655983d714b7adecf13676289/README.md
+Evaluation & algorithms,Minimax,RezuanMustafaHasan/SholoGuti,https://github.com/RezuanMustafaHasan/SholoGuti/blob/f28167205a4dafd97dea2cfe65fae8f0e041a91e/backend/src/ai/minimax.js
+Evaluation & algorithms,Alpha-beta pruning,RezuanMustafaHasan/SholoGuti,https://github.com/RezuanMustafaHasan/SholoGuti/blob/f28167205a4dafd97dea2cfe65fae8f0e041a91e/backend/src/ai/minimax.js
+Evaluation & algorithms,Monte Carlo tree search,RezuanMustafaHasan/SholoGuti,https://github.com/RezuanMustafaHasan/SholoGuti/blob/f28167205a4dafd97dea2cfe65fae8f0e041a91e/backend/src/ai/mcts.js
+Evaluation & algorithms,Iterative deepening,RezuanMustafaHasan/SholoGuti,https://github.com/RezuanMustafaHasan/SholoGuti/blob/f28167205a4dafd97dea2cfe65fae8f0e041a91e/backend/src/ai/iddfs.js
+Web & mobile,React,RezuanMustafaHasan/Photon,https://github.com/RezuanMustafaHasan/Photon/blob/08ec2229077872bf1942fa0f257f987ec93dc229/docs/ARCHITECTURE.md
+Web & mobile,Vite,RezuanMustafaHasan/Photon,https://github.com/RezuanMustafaHasan/Photon/blob/08ec2229077872bf1942fa0f257f987ec93dc229/docs/ARCHITECTURE.md
+Web & mobile,Node.js,RezuanMustafaHasan/Photon,https://github.com/RezuanMustafaHasan/Photon/blob/08ec2229077872bf1942fa0f257f987ec93dc229/docs/ARCHITECTURE.md
+Web & mobile,Express,RezuanMustafaHasan/Photon,https://github.com/RezuanMustafaHasan/Photon/blob/08ec2229077872bf1942fa0f257f987ec93dc229/docs/ARCHITECTURE.md
+Web & mobile,FastAPI,RezuanMustafaHasan/Photon,https://github.com/RezuanMustafaHasan/Photon/blob/08ec2229077872bf1942fa0f257f987ec93dc229/docs/ARCHITECTURE.md
+Web & mobile,SwiftUI,RezuanMustafaHasan/NewsBit,https://github.com/RezuanMustafaHasan/NewsBit/blob/4531b9b88f021c9da58620ac1fafc19b0aaeeb57/NewsBit/NewsFeedService.swift
+Web & mobile,Combine,RezuanMustafaHasan/NewsBit,https://github.com/RezuanMustafaHasan/NewsBit/blob/4531b9b88f021c9da58620ac1fafc19b0aaeeb57/NewsBit/NewsFeedService.swift
+Web & mobile,Spring Boot,RezuanMustafaHasan/NewsBitAPI,https://github.com/RezuanMustafaHasan/NewsBitAPI/blob/f65506bc19b8c595ac0865cc60285a04a3ef29d1/README.md
+Web & mobile,Spring Security,RezuanMustafaHasan/NewsBitAPI,https://github.com/RezuanMustafaHasan/NewsBitAPI/blob/f65506bc19b8c595ac0865cc60285a04a3ef29d1/README.md
+Web & mobile,REST APIs,RezuanMustafaHasan/NewsBitAPI,https://github.com/RezuanMustafaHasan/NewsBitAPI/blob/f65506bc19b8c595ac0865cc60285a04a3ef29d1/README.md
+Web & mobile,Pydantic,RezuanMustafaHasan/Photon,https://github.com/RezuanMustafaHasan/Photon/blob/08ec2229077872bf1942fa0f257f987ec93dc229/FastAPI/main.py
+Web & mobile,Thymeleaf,RezuanMustafaHasan/mini-marketplace,https://github.com/RezuanMustafaHasan/mini-marketplace/blob/0a5c8fb186eddb0174b9ef294385752578301041/README.md
+Web & mobile,Bootstrap,RezuanMustafaHasan/mini-marketplace,https://github.com/RezuanMustafaHasan/mini-marketplace/blob/0a5c8fb186eddb0174b9ef294385752578301041/README.md
+Web & mobile,EJS,RezuanMustafaHasan/Wanderlust,https://github.com/RezuanMustafaHasan/Wanderlust/blob/a4982a080f7f52754f0cdacff165f6f3fb3f36a5/README.md
+Web & mobile,Mapbox,RezuanMustafaHasan/Wanderlust,https://github.com/RezuanMustafaHasan/Wanderlust/blob/a4982a080f7f52754f0cdacff165f6f3fb3f36a5/README.md
+Web & mobile,Passport,RezuanMustafaHasan/Wanderlust,https://github.com/RezuanMustafaHasan/Wanderlust/blob/a4982a080f7f52754f0cdacff165f6f3fb3f36a5/README.md
+Web & mobile,Joi,RezuanMustafaHasan/Wanderlust,https://github.com/RezuanMustafaHasan/Wanderlust/blob/a4982a080f7f52754f0cdacff165f6f3fb3f36a5/README.md
+Data & storage,PostgreSQL,RezuanMustafaHasan/mini-marketplace,https://github.com/RezuanMustafaHasan/mini-marketplace/blob/0a5c8fb186eddb0174b9ef294385752578301041/README.md
+Data & storage,Spring Data JPA,RezuanMustafaHasan/mini-marketplace,https://github.com/RezuanMustafaHasan/mini-marketplace/blob/0a5c8fb186eddb0174b9ef294385752578301041/README.md
+Data & storage,H2,RezuanMustafaHasan/mini-marketplace,https://github.com/RezuanMustafaHasan/mini-marketplace/blob/0a5c8fb186eddb0174b9ef294385752578301041/README.md
+Data & storage,Web scraping,RezuanMustafaHasan/Stock-Analyzer,https://github.com/RezuanMustafaHasan/Stock-Analyzer/blob/5016316d0feabe249e47d2aa7a1f6f54fee275b4/backend2/services/stockScraper.js
+Data & storage,Cheerio,RezuanMustafaHasan/Stock-Analyzer,https://github.com/RezuanMustafaHasan/Stock-Analyzer/blob/5016316d0feabe249e47d2aa7a1f6f54fee275b4/backend2/services/stockScraper.js
+Data & storage,MySQL,RezuanMustafaHasan/Stock-Analyzer,https://github.com/RezuanMustafaHasan/Stock-Analyzer/blob/5016316d0feabe249e47d2aa7a1f6f54fee275b4/backend2/schema.sql
+Data & storage,Relational schema design,RezuanMustafaHasan/Stock-Analyzer,https://github.com/RezuanMustafaHasan/Stock-Analyzer/blob/5016316d0feabe249e47d2aa7a1f6f54fee275b4/backend2/schema.sql
+Data & storage,MongoDB,RezuanMustafaHasan/Wanderlust,https://github.com/RezuanMustafaHasan/Wanderlust/blob/a4982a080f7f52754f0cdacff165f6f3fb3f36a5/README.md
+Data & storage,Mongoose,RezuanMustafaHasan/Wanderlust,https://github.com/RezuanMustafaHasan/Wanderlust/blob/a4982a080f7f52754f0cdacff165f6f3fb3f36a5/README.md
+Data & storage,Cloudinary,RezuanMustafaHasan/Wanderlust,https://github.com/RezuanMustafaHasan/Wanderlust/blob/a4982a080f7f52754f0cdacff165f6f3fb3f36a5/README.md
+Data & storage,Cloud Firestore,RezuanMustafaHasan/NewsBit,https://github.com/RezuanMustafaHasan/NewsBit/blob/4531b9b88f021c9da58620ac1fafc19b0aaeeb57/README.md
+Data & storage,Firebase Authentication,RezuanMustafaHasan/NewsBit,https://github.com/RezuanMustafaHasan/NewsBit/blob/4531b9b88f021c9da58620ac1fafc19b0aaeeb57/README.md
+Data & storage,Market-data integration,RezuanMustafaHasan/Bloomfolio,https://github.com/RezuanMustafaHasan/Bloomfolio/blob/2d0296a8659cda20e743f96622c05b58fc91751f/services/market-data/provider.py
+Data & storage,Response caching,RezuanMustafaHasan/Bloomfolio,https://github.com/RezuanMustafaHasan/Bloomfolio/blob/2d0296a8659cda20e743f96622c05b58fc91751f/services/market-data/provider.py
+Graphics & systems,OpenGL,RezuanMustafaHasan/ParcelSortingCoveyorOpenGL,https://github.com/RezuanMustafaHasan/ParcelSortingCoveyorOpenGL/blob/999ccb9f0c192ea30a7f043f58fce3899ac530f8/README.md
+Graphics & systems,GLFW,RezuanMustafaHasan/ParcelSortingCoveyorOpenGL,https://github.com/RezuanMustafaHasan/ParcelSortingCoveyorOpenGL/blob/999ccb9f0c192ea30a7f043f58fce3899ac530f8/README.md
+Graphics & systems,GLM,RezuanMustafaHasan/ParcelSortingCoveyorOpenGL,https://github.com/RezuanMustafaHasan/ParcelSortingCoveyorOpenGL/blob/999ccb9f0c192ea30a7f043f58fce3899ac530f8/README.md
+Graphics & systems,Shadow mapping,RezuanMustafaHasan/ParcelSortingCoveyorOpenGL,https://github.com/RezuanMustafaHasan/ParcelSortingCoveyorOpenGL/blob/999ccb9f0c192ea30a7f043f58fce3899ac530f8/README.md
+Graphics & systems,GLSL,RezuanMustafaHasan/ParcelSortingCoveyorOpenGL,https://github.com/RezuanMustafaHasan/ParcelSortingCoveyorOpenGL/blob/999ccb9f0c192ea30a7f043f58fce3899ac530f8/shaders/basic.frag
+Graphics & systems,Flex,RezuanMustafaHasan/CompilerProjectAST,https://github.com/RezuanMustafaHasan/CompilerProjectAST/blob/7c6dea2a324353530050473e4eb3d9218f80da2b/README.md
+Graphics & systems,Bison,RezuanMustafaHasan/CompilerProjectAST,https://github.com/RezuanMustafaHasan/CompilerProjectAST/blob/7c6dea2a324353530050473e4eb3d9218f80da2b/README.md
+Graphics & systems,Abstract syntax trees,RezuanMustafaHasan/CompilerProjectAST,https://github.com/RezuanMustafaHasan/CompilerProjectAST/blob/7c6dea2a324353530050473e4eb3d9218f80da2b/README.md
+Graphics & systems,Federated systems,tasmirz/jagoo-bahee,https://github.com/tasmirz/jagoo-bahee/blob/458ac40bb96390a545f517416fd7eccf8f105868/final-paper/IEEE-conference-template-062824/iccit2026-paper-camera-ready.tex
+Graphics & systems,Network emulation,tasmirz/jagoo-bahee,https://github.com/tasmirz/jagoo-bahee/blob/458ac40bb96390a545f517416fd7eccf8f105868/final-paper/IEEE-conference-template-062824/iccit2026-paper-camera-ready.tex
+Graphics & systems,Latency measurement,tasmirz/jagoo-bahee,https://github.com/tasmirz/jagoo-bahee/blob/458ac40bb96390a545f517416fd7eccf8f105868/final-paper/IEEE-conference-template-062824/iccit2026-paper-camera-ready.tex
+Graphics & systems,gRPC federation,tasmirz/jagoo-bahee,https://github.com/tasmirz/jagoo-bahee/blob/458ac40bb96390a545f517416fd7eccf8f105868/final-paper/IEEE-conference-template-062824/iccit2026-paper-camera-ready.tex
+Testing & delivery,Playwright,RezuanMustafaHasan/Photon,https://github.com/RezuanMustafaHasan/Photon/blob/08ec2229077872bf1942fa0f257f987ec93dc229/e2e/workflows.spec.mjs
+Testing & delivery,End-to-end testing,RezuanMustafaHasan/Photon,https://github.com/RezuanMustafaHasan/Photon/blob/08ec2229077872bf1942fa0f257f987ec93dc229/e2e/workflows.spec.mjs
+Testing & delivery,Docker,RezuanMustafaHasan/mini-marketplace,https://github.com/RezuanMustafaHasan/mini-marketplace/blob/0a5c8fb186eddb0174b9ef294385752578301041/README.md
+Testing & delivery,Docker Compose,RezuanMustafaHasan/mini-marketplace,https://github.com/RezuanMustafaHasan/mini-marketplace/blob/0a5c8fb186eddb0174b9ef294385752578301041/README.md
+Testing & delivery,Maven,RezuanMustafaHasan/mini-marketplace,https://github.com/RezuanMustafaHasan/mini-marketplace/blob/0a5c8fb186eddb0174b9ef294385752578301041/README.md
+Testing & delivery,Render,RezuanMustafaHasan/mini-marketplace,https://github.com/RezuanMustafaHasan/mini-marketplace/blob/0a5c8fb186eddb0174b9ef294385752578301041/README.md
+Testing & delivery,GitHub,RezuanMustafaHasan/mini-marketplace,https://github.com/RezuanMustafaHasan/mini-marketplace/blob/0a5c8fb186eddb0174b9ef294385752578301041/.github/workflows/ci.yml
+Testing & delivery,GitHub Actions,RezuanMustafaHasan/mini-marketplace,https://github.com/RezuanMustafaHasan/mini-marketplace/blob/0a5c8fb186eddb0174b9ef294385752578301041/.github/workflows/ci.yml
+Testing & delivery,Git,RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration,https://github.com/RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration/blob/b6c842cc3295f26655983d714b7adecf13676289/README.md
+Testing & delivery,Git LFS,RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration,https://github.com/RezuanMustafaHasan/BERT-BiLSTM-PucntuationRestoration/blob/b6c842cc3295f26655983d714b7adecf13676289/README.md
+Testing & delivery,CMake,RezuanMustafaHasan/ParcelSortingCoveyorOpenGL,https://github.com/RezuanMustafaHasan/ParcelSortingCoveyorOpenGL/blob/999ccb9f0c192ea30a7f043f58fce3899ac530f8/CMakeLists.txt
